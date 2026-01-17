@@ -1,0 +1,1 @@
+# AHK Macro in rust

@@ -1,0 +1,12 @@
+[package]
+name = "ahkmacro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.33.3"
+egui = "0.33.3"
+enigo = "0.6.1"
+glob = "0.3.3"
+parking_lot = "0.12.5"
+rdev = "0.5.3"
